@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# scaricati dal notebook al primo avvio
+data/raw/*
+!data/raw/fia_manual_updates.csv
+f1_cache/
+*_old.csv
