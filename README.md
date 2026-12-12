@@ -14,6 +14,7 @@ of FIA car-presentation documents and OpenF1 session times, 2024–2026.
 (The notebook text is in Italian; the report is in English.)
 
 ## How to run
+Python 3.13.5 (tested),
 pip install -r requirements.txt, then Restart & Run All.
 First run downloads the FIA PDFs and uses the OpenF1 API (internet needed, ~<tempo> min).
 
