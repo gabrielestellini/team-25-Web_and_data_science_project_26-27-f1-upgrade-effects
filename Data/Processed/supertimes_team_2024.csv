@@ -1,0 +1,481 @@
+Team,S1,S2,S3,n_valid_laps,S1_session,S2_session,S3_session,ideal_lap,gap_pct,scope,season,round,event,event_format,n_sessions,source
+Alpine,29.142,38.857,22.717,191,Qualifying,Qualifying,Qualifying,90.716,1.8319788065196851,weekend,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Aston Martin,28.65,38.236,22.374,198,Qualifying,Qualifying,Qualifying,89.25999999999999,0.19756634187955147,weekend,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Ferrari,28.762,38.059,22.263,202,Qualifying,Qualifying,Qualifying,89.084,0.0,weekend,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Haas F1 Team,28.834,38.636,22.381,210,Qualifying,Qualifying,Qualifying,89.851,0.8609851376229161,weekend,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Kick Sauber,29.063,38.944,22.658,178,Qualifying,Qualifying,Qualifying,90.665,1.774729468815961,weekend,2024,1,Bahrain Grand Prix,conventional,5,openf1
+McLaren,28.836,38.207,22.362,191,Qualifying,Qualifying,Qualifying,89.405,0.3603340667235333,weekend,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Mercedes,28.8,38.421,22.264,193,Qualifying,Qualifying,Qualifying,89.485,0.45013694939606275,weekend,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Racing Bulls,28.821,38.727,22.581,203,Qualifying,Qualifying,Qualifying,90.129,1.1730501549099825,weekend,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Red Bull Racing,28.509,38.269,22.374,197,Qualifying,Qualifying,Qualifying,89.15199999999999,0.07633245027163227,weekend,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Williams,28.858,38.75,22.553,176,Qualifying,Qualifying,Qualifying,90.161,1.2089713079789899,weekend,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Alpine,29.142,38.857,22.717,7,Qualifying,Qualifying,Qualifying,90.716,1.8319788065196851,qualifying,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Aston Martin,28.65,38.236,22.374,10,Qualifying,Qualifying,Qualifying,89.25999999999999,0.19756634187955147,qualifying,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Ferrari,28.762,38.059,22.263,13,Qualifying,Qualifying,Qualifying,89.084,0.0,qualifying,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Haas F1 Team,28.834,38.636,22.381,10,Qualifying,Qualifying,Qualifying,89.851,0.8609851376229161,qualifying,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Kick Sauber,29.063,38.944,22.658,6,Qualifying,Qualifying,Qualifying,90.665,1.774729468815961,qualifying,2024,1,Bahrain Grand Prix,conventional,5,openf1
+McLaren,28.836,38.207,22.362,10,Qualifying,Qualifying,Qualifying,89.405,0.3603340667235333,qualifying,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Mercedes,28.8,38.421,22.264,12,Qualifying,Qualifying,Qualifying,89.485,0.45013694939606275,qualifying,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Racing Bulls,28.821,38.727,22.581,10,Qualifying,Qualifying,Qualifying,90.129,1.1730501549099825,qualifying,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Red Bull Racing,28.509,38.269,22.374,11,Qualifying,Qualifying,Qualifying,89.15199999999999,0.07633245027163227,qualifying,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Williams,28.858,38.75,22.553,8,Qualifying,Qualifying,Qualifying,90.161,1.2089713079789899,qualifying,2024,1,Bahrain Grand Prix,conventional,5,openf1
+Alpine,32.518,28.25,28.542,159,Qualifying,Qualifying,Qualifying,89.31,2.1012438265959332,weekend,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Aston Martin,31.84,27.823,28.183,158,Qualifying,Qualifying,Qualifying,87.846,0.4275653923541123,weekend,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Ferrari,31.933,27.842,28.016,205,Qualifying,Qualifying,Qualifying,87.791,0.3646881287726167,weekend,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Haas F1 Team,32.509,28.098,28.345,170,Qualifying,Qualifying,Qualifying,88.952,1.6919700018291461,weekend,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Kick Sauber,32.479,28.292,28.359,190,Qualifying,Qualifying,Qualifying,89.13,1.8954636912383194,weekend,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+McLaren,31.88,27.888,28.207,185,Qualifying,Qualifying,Qualifying,87.975,0.5750411560270452,weekend,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Mercedes,32.293,27.823,28.139,188,Qualifying,Qualifying,Qualifying,88.255,0.8951435888055359,weekend,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Racing Bulls,32.18,28.057,28.238,205,Qualifying,Qualifying,Qualifying,88.475,1.146652643131496,weekend,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Red Bull Racing,31.763,27.8,27.909,198,Qualifying,Qualifying,Qualifying,87.47200000000001,0.0,weekend,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Williams,32.284,28.125,28.371,194,Qualifying,Qualifying,Qualifying,88.78,1.4953356502652282,weekend,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Alpine,32.518,28.25,28.542,13,Qualifying,Qualifying,Qualifying,89.31,2.1012438265959332,qualifying,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Aston Martin,31.84,27.823,28.183,16,Qualifying,Qualifying,Qualifying,87.846,0.4275653923541123,qualifying,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Ferrari,31.933,27.842,28.016,21,Qualifying,Qualifying,Qualifying,87.791,0.3646881287726167,qualifying,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Haas F1 Team,32.509,28.098,28.345,9,Qualifying,Qualifying,Qualifying,88.952,1.6919700018291461,qualifying,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Kick Sauber,32.479,28.292,28.359,7,Qualifying,Qualifying,Qualifying,89.13,1.8954636912383194,qualifying,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+McLaren,31.88,27.888,28.207,20,Qualifying,Qualifying,Qualifying,87.975,0.5750411560270452,qualifying,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Mercedes,32.293,27.823,28.139,19,Qualifying,Qualifying,Qualifying,88.255,0.8951435888055359,qualifying,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Racing Bulls,32.18,28.057,28.238,11,Qualifying,Qualifying,Qualifying,88.475,1.146652643131496,qualifying,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Red Bull Racing,31.763,27.8,27.909,14,Qualifying,Qualifying,Qualifying,87.47200000000001,0.0,qualifying,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Williams,32.284,28.125,28.371,13,Qualifying,Qualifying,Qualifying,88.78,1.4953356502652282,qualifying,2024,2,Saudi Arabian Grand Prix,conventional,5,openf1
+Alpine,26.857,17.581,33.147,232,Qualifying,Qualifying,Qualifying,77.58500000000001,2.234842994373354,weekend,2024,3,Australian Grand Prix,conventional,5,openf1
+Aston Martin,26.445,17.446,32.66,216,Qualifying,Qualifying,Qualifying,76.551,0.8723266876622393,weekend,2024,3,Australian Grand Prix,conventional,5,openf1
+Ferrari,26.222,17.423,32.353,197,Qualifying,Qualifying,Qualifying,75.99799999999999,0.14363082923740667,weekend,2024,3,Australian Grand Prix,conventional,5,openf1
+Haas F1 Team,26.768,17.488,33.084,202,Qualifying,Race,Qualifying,77.34,1.912003057096534,weekend,2024,3,Australian Grand Prix,conventional,5,openf1
+Kick Sauber,26.711,17.604,32.963,195,Qualifying,Qualifying,Practice 3,77.27799999999999,1.8303047872550549,weekend,2024,3,Australian Grand Prix,conventional,5,openf1
+McLaren,26.393,17.367,32.555,200,Qualifying,Qualifying,Qualifying,76.315,0.5613461766527328,weekend,2024,3,Australian Grand Prix,conventional,5,openf1
+Mercedes,26.501,17.476,32.631,163,Qualifying,Qualifying,Practice 3,76.608,0.9474363873552161,weekend,2024,3,Australian Grand Prix,conventional,5,openf1
+Racing Bulls,26.513,17.507,32.714,209,Qualifying,Qualifying,Qualifying,76.73400000000001,1.11346835509758,weekend,2024,3,Australian Grand Prix,conventional,5,openf1
+Red Bull Racing,26.262,17.289,32.338,166,Qualifying,Qualifying,Qualifying,75.88900000000001,0.0,weekend,2024,3,Australian Grand Prix,conventional,5,openf1
+Williams,26.643,17.546,32.923,105,Qualifying,Qualifying,Qualifying,77.112,1.611564258324627,weekend,2024,3,Australian Grand Prix,conventional,5,openf1
+Alpine,26.857,17.581,33.147,20,Qualifying,Qualifying,Qualifying,77.58500000000001,2.234842994373354,qualifying,2024,3,Australian Grand Prix,conventional,5,openf1
+Aston Martin,26.445,17.446,32.66,24,Qualifying,Qualifying,Qualifying,76.551,0.8723266876622393,qualifying,2024,3,Australian Grand Prix,conventional,5,openf1
+Ferrari,26.222,17.423,32.353,16,Qualifying,Qualifying,Qualifying,75.99799999999999,0.14363082923740667,qualifying,2024,3,Australian Grand Prix,conventional,5,openf1
+Haas F1 Team,26.768,17.515,33.084,9,Qualifying,Qualifying,Qualifying,77.367,1.947581335898474,qualifying,2024,3,Australian Grand Prix,conventional,5,openf1
+Kick Sauber,26.711,17.604,32.966,12,Qualifying,Qualifying,Qualifying,77.281,1.834257929344174,qualifying,2024,3,Australian Grand Prix,conventional,5,openf1
+McLaren,26.393,17.367,32.555,13,Qualifying,Qualifying,Qualifying,76.315,0.5613461766527328,qualifying,2024,3,Australian Grand Prix,conventional,5,openf1
+Mercedes,26.501,17.476,32.675,20,Qualifying,Qualifying,Qualifying,76.652,1.0054158046620687,qualifying,2024,3,Australian Grand Prix,conventional,5,openf1
+Racing Bulls,26.513,17.507,32.714,7,Qualifying,Qualifying,Qualifying,76.73400000000001,1.11346835509758,qualifying,2024,3,Australian Grand Prix,conventional,5,openf1
+Red Bull Racing,26.262,17.289,32.338,16,Qualifying,Qualifying,Qualifying,75.88900000000001,0.0,qualifying,2024,3,Australian Grand Prix,conventional,5,openf1
+Williams,26.643,17.546,32.923,5,Qualifying,Qualifying,Qualifying,77.112,1.611564258324627,qualifying,2024,3,Australian Grand Prix,conventional,5,openf1
+Alpine,31.468,40.456,17.85,157,Qualifying,Qualifying,Qualifying,89.774,1.9660847540406534,weekend,2024,4,Japanese Grand Prix,conventional,5,openf1
+Aston Martin,30.964,40.027,17.695,157,Qualifying,Qualifying,Qualifying,88.686,0.7303249548516133,weekend,2024,4,Japanese Grand Prix,conventional,5,openf1
+Ferrari,30.968,39.866,17.722,176,Qualifying,Qualifying,Qualifying,88.55600000000001,0.582669831786764,weekend,2024,4,Japanese Grand Prix,conventional,5,openf1
+Haas F1 Team,31.558,40.238,17.698,159,Qualifying,Qualifying,Qualifying,89.494,1.648058335131708,weekend,2024,4,Japanese Grand Prix,conventional,5,openf1
+Kick Sauber,31.357,40.359,17.734,109,Qualifying,Qualifying,Qualifying,89.45000000000002,1.5980827550174714,weekend,2024,4,Japanese Grand Prix,conventional,5,openf1
+McLaren,30.8,40.039,17.634,154,Qualifying,Qualifying,Qualifying,88.473,0.4883977147530194,weekend,2024,4,Japanese Grand Prix,conventional,5,openf1
+Mercedes,30.915,40.008,17.695,160,Qualifying,Qualifying,Qualifying,88.618,0.6530899674022983,weekend,2024,4,Japanese Grand Prix,conventional,5,openf1
+Racing Bulls,31.283,40.248,17.711,124,Qualifying,Qualifying,Qualifying,89.242,1.3618345581136726,weekend,2024,4,Japanese Grand Prix,conventional,5,openf1
+Red Bull Racing,30.777,39.763,17.503,154,Qualifying,Qualifying,Qualifying,88.04299999999999,0.0,weekend,2024,4,Japanese Grand Prix,conventional,5,openf1
+Williams,31.584,40.381,17.66,91,Qualifying,Qualifying,Practice 3,89.625,1.796849266835543,weekend,2024,4,Japanese Grand Prix,conventional,5,openf1
+Alpine,31.468,40.456,17.85,8,Qualifying,Qualifying,Qualifying,89.774,1.9660847540406534,qualifying,2024,4,Japanese Grand Prix,conventional,5,openf1
+Aston Martin,30.964,40.027,17.695,8,Qualifying,Qualifying,Qualifying,88.686,0.7303249548516133,qualifying,2024,4,Japanese Grand Prix,conventional,5,openf1
+Ferrari,30.968,39.866,17.722,10,Qualifying,Qualifying,Qualifying,88.55600000000001,0.582669831786764,qualifying,2024,4,Japanese Grand Prix,conventional,5,openf1
+Haas F1 Team,31.558,40.238,17.698,8,Qualifying,Qualifying,Qualifying,89.494,1.648058335131708,qualifying,2024,4,Japanese Grand Prix,conventional,5,openf1
+Kick Sauber,31.357,40.359,17.734,8,Qualifying,Qualifying,Qualifying,89.45000000000002,1.5980827550174714,qualifying,2024,4,Japanese Grand Prix,conventional,5,openf1
+McLaren,30.8,40.039,17.634,10,Qualifying,Qualifying,Qualifying,88.473,0.4883977147530194,qualifying,2024,4,Japanese Grand Prix,conventional,5,openf1
+Mercedes,30.915,40.008,17.695,12,Qualifying,Qualifying,Qualifying,88.618,0.6530899674022983,qualifying,2024,4,Japanese Grand Prix,conventional,5,openf1
+Racing Bulls,31.283,40.248,17.711,12,Qualifying,Qualifying,Qualifying,89.242,1.3618345581136726,qualifying,2024,4,Japanese Grand Prix,conventional,5,openf1
+Red Bull Racing,30.777,39.763,17.503,10,Qualifying,Qualifying,Qualifying,88.04299999999999,0.0,qualifying,2024,4,Japanese Grand Prix,conventional,5,openf1
+Williams,31.584,40.381,17.699,7,Qualifying,Qualifying,Qualifying,89.664,1.8411458037549844,qualifying,2024,4,Japanese Grand Prix,conventional,5,openf1
+Alpine,25.1,28.691,41.303,169,Qualifying,Qualifying,Qualifying,95.094,1.76467440740542,weekend,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Aston Martin,24.86,28.308,40.783,166,Sprint Qualifying,Qualifying,Qualifying,93.951,0.5414949970570904,weekend,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Ferrari,24.988,28.241,40.74,179,Sprint Qualifying,Qualifying,Qualifying,93.969,0.5607576649365953,weekend,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Haas F1 Team,24.948,28.509,40.926,171,Qualifying,Sprint Qualifying,Qualifying,94.38300000000001,1.003799026165142,weekend,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Kick Sauber,24.971,28.298,40.979,154,Sprint Qualifying,Sprint Qualifying,Qualifying,94.24799999999999,0.8593290170688661,weekend,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+McLaren,24.885,28.235,40.744,174,Sprint Qualifying,Sprint Qualifying,Qualifying,93.864,0.4483921023061832,weekend,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Mercedes,25.095,28.389,40.785,167,Sprint Qualifying,Sprint Qualifying,Qualifying,94.26899999999999,0.8818021295949441,weekend,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Racing Bulls,25.114,28.623,41.065,129,Qualifying,Qualifying,Qualifying,94.80199999999999,1.452191128471303,weekend,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Red Bull Racing,24.91,28.024,40.511,175,Qualifying,Sprint Qualifying,Qualifying,93.445,0.0,weekend,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Williams,25.178,28.665,41.116,153,Qualifying,Qualifying,Qualifying,94.959,1.6202043983091663,weekend,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Alpine,25.1,28.691,41.303,12,Qualifying,Qualifying,Qualifying,95.094,1.6080949684257773,qualifying,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Aston Martin,24.925,28.308,40.783,10,Qualifying,Qualifying,Qualifying,94.016,0.45625020034405495,qualifying,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Ferrari,25.044,28.241,40.74,14,Qualifying,Qualifying,Qualifying,94.025,0.465866715105423,qualifying,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Haas F1 Team,24.948,28.571,40.926,9,Qualifying,Qualifying,Qualifying,94.44500000000001,0.9146374039684213,qualifying,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Kick Sauber,25.041,28.458,40.979,7,Qualifying,Qualifying,Qualifying,94.478,0.9498979580933709,qualifying,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+McLaren,24.984,28.263,40.744,9,Qualifying,Qualifying,Qualifying,93.991,0.42953765934030663,qualifying,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Mercedes,25.171,28.415,40.785,9,Qualifying,Qualifying,Qualifying,94.371,0.835568282597321,qualifying,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Racing Bulls,25.114,28.623,41.065,8,Qualifying,Qualifying,Qualifying,94.80199999999999,1.2960924895019543,qualifying,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Red Bull Racing,24.91,28.168,40.511,13,Qualifying,Qualifying,Qualifying,93.589,0.0,qualifying,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Williams,25.178,28.665,41.116,4,Qualifying,Qualifying,Qualifying,94.959,1.463847247005523,qualifying,2024,5,Chinese Grand Prix,sprint_qualifying,5,openf1
+Alpine,29.28,33.605,25.019,186,Qualifying,Qualifying,Sprint Qualifying,87.904,0.952052828021821,weekend,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Aston Martin,29.271,33.596,24.992,158,Qualifying,Sprint Qualifying,Qualifying,87.859,0.9003732414585075,weekend,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Ferrari,28.793,33.524,24.936,180,Qualifying,Qualifying,Qualifying,87.253,0.20442147573929148,weekend,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Haas F1 Team,29.281,33.719,24.902,182,Qualifying,Sprint Qualifying,Qualifying,87.902,0.9497559575079029,weekend,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Kick Sauber,29.47,33.849,25.105,171,Qualifying,Qualifying,Qualifying,88.42399999999999,1.5492391616422463,weekend,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+McLaren,28.928,33.438,24.924,168,Qualifying,Sprint Qualifying,Sprint Qualifying,87.28999999999999,0.24691358024691024,weekend,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Mercedes,29.02,33.635,25.02,175,Qualifying,Qualifying,Qualifying,87.675,0.6890611541774172,weekend,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Racing Bulls,29.266,33.634,25.072,184,Sprint Qualifying,Sprint Qualifying,Qualifying,87.972,1.0301464254952597,weekend,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Red Bull Racing,28.783,33.44,24.852,177,Qualifying,Qualifying,Qualifying,87.075,0.0,weekend,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Williams,29.498,33.736,24.944,143,Qualifying,Qualifying,Qualifying,88.178,1.2667240884295161,weekend,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Alpine,29.28,33.605,25.022,11,Qualifying,Qualifying,Qualifying,87.907,0.9554981337926982,qualifying,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Aston Martin,29.271,33.778,24.992,13,Qualifying,Qualifying,Qualifying,88.041,1.1093884582256575,qualifying,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Ferrari,28.793,33.524,24.936,14,Qualifying,Qualifying,Qualifying,87.253,0.20442147573929148,qualifying,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Haas F1 Team,29.281,33.725,24.902,11,Qualifying,Qualifying,Qualifying,87.908,0.9566465690496573,qualifying,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Kick Sauber,29.47,33.849,25.105,6,Qualifying,Qualifying,Qualifying,88.42399999999999,1.5492391616422463,qualifying,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+McLaren,28.928,33.53,24.95,14,Qualifying,Qualifying,Qualifying,87.408,0.38242894056848,qualifying,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Mercedes,29.02,33.635,25.02,14,Qualifying,Qualifying,Qualifying,87.675,0.6890611541774172,qualifying,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Racing Bulls,29.27,33.689,25.072,13,Qualifying,Qualifying,Qualifying,88.031,1.0979041056560446,qualifying,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Red Bull Racing,28.783,33.44,24.852,12,Qualifying,Qualifying,Qualifying,87.075,0.0,qualifying,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Williams,29.498,33.736,24.944,9,Qualifying,Qualifying,Qualifying,88.178,1.2667240884295161,qualifying,2024,6,Miami Grand Prix,sprint_qualifying,5,openf1
+Alpine,24.051,26.211,25.607,231,Qualifying,Qualifying,Qualifying,75.869,1.5758046377122081,weekend,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Aston Martin,23.952,26.2,25.84,214,Qualifying,Qualifying,Qualifying,75.992,1.7404809082632866,weekend,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Ferrari,23.725,25.935,25.243,241,Qualifying,Qualifying,Qualifying,74.90299999999999,0.282493439725795,weekend,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Haas F1 Team,23.895,26.087,25.565,225,Qualifying,Qualifying,Qualifying,75.547,1.1447009050500778,weekend,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Kick Sauber,24.202,26.578,25.761,203,Qualifying,Qualifying,Practice 3,76.541,2.475499384137536,weekend,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+McLaren,23.608,25.921,25.163,211,Qualifying,Qualifying,Qualifying,74.692,0.0,weekend,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Mercedes,23.632,26.101,25.451,230,Qualifying,Qualifying,Qualifying,75.184,0.6587050822042473,weekend,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Racing Bulls,23.663,26.063,25.411,231,Qualifying,Qualifying,Qualifying,75.137,0.5957800032132088,weekend,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Red Bull Racing,23.408,25.922,25.39,208,Qualifying,Qualifying,Qualifying,74.72,0.03748728110106736,weekend,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Williams,23.97,26.489,25.741,174,Qualifying,Qualifying,Qualifying,76.2,2.0189578535854125,weekend,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Alpine,24.051,26.211,25.607,7,Qualifying,Qualifying,Qualifying,75.869,1.5758046377122081,qualifying,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Aston Martin,23.952,26.2,25.84,8,Qualifying,Qualifying,Qualifying,75.992,1.7404809082632866,qualifying,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Ferrari,23.725,25.935,25.243,15,Qualifying,Qualifying,Qualifying,74.90299999999999,0.282493439725795,qualifying,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Haas F1 Team,23.895,26.087,25.565,10,Qualifying,Qualifying,Qualifying,75.547,1.1447009050500778,qualifying,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Kick Sauber,24.202,26.578,25.823,5,Qualifying,Qualifying,Qualifying,76.60300000000001,2.5585069351470313,qualifying,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+McLaren,23.608,25.921,25.163,10,Qualifying,Qualifying,Qualifying,74.692,0.0,qualifying,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Mercedes,23.632,26.101,25.451,10,Qualifying,Qualifying,Qualifying,75.184,0.6587050822042473,qualifying,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Racing Bulls,23.663,26.063,25.411,9,Qualifying,Qualifying,Qualifying,75.137,0.5957800032132088,qualifying,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Red Bull Racing,23.408,25.922,25.39,10,Qualifying,Qualifying,Qualifying,74.72,0.03748728110106736,qualifying,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Williams,23.97,26.489,25.741,4,Qualifying,Qualifying,Qualifying,76.2,2.0189578535854125,qualifying,2024,7,Emilia Romagna Grand Prix,conventional,5,openf1
+Alpine,18.481,33.401,18.962,222,Qualifying,Qualifying,Qualifying,70.84400000000001,0.9245672768715796,weekend,2024,8,Monaco Grand Prix,conventional,5,openf1
+Aston Martin,18.542,33.773,19.102,263,Qualifying,Qualifying,Qualifying,71.417,1.740864733955405,weekend,2024,8,Monaco Grand Prix,conventional,5,openf1
+Ferrari,18.386,33.174,18.71,304,Qualifying,Qualifying,Qualifying,70.27000000000001,0.10684521689579007,weekend,2024,8,Monaco Grand Prix,conventional,5,openf1
+Haas F1 Team,18.658,33.631,19.093,149,Qualifying,Qualifying,Qualifying,71.382,1.6910036327373756,weekend,2024,8,Monaco Grand Prix,conventional,5,openf1
+Kick Sauber,19.052,34.008,19.297,263,Qualifying,Qualifying,Practice 2,72.357,3.0799914523826466,weekend,2024,8,Monaco Grand Prix,conventional,5,openf1
+McLaren,18.303,33.156,18.736,290,Qualifying,Qualifying,Qualifying,70.19500000000001,0.0,weekend,2024,8,Monaco Grand Prix,conventional,5,openf1
+Mercedes,18.244,33.439,18.81,296,Qualifying,Qualifying,Qualifying,70.493,0.4245316617992545,weekend,2024,8,Monaco Grand Prix,conventional,5,openf1
+Racing Bulls,18.595,33.47,18.793,312,Qualifying,Qualifying,Qualifying,70.858,0.9445117173587869,weekend,2024,8,Monaco Grand Prix,conventional,5,openf1
+Red Bull Racing,18.255,33.424,18.888,213,Qualifying,Qualifying,Qualifying,70.56700000000001,0.529952275803125,weekend,2024,8,Monaco Grand Prix,conventional,5,openf1
+Williams,18.487,33.597,18.864,294,Qualifying,Qualifying,Qualifying,70.94800000000001,1.0727259776337261,weekend,2024,8,Monaco Grand Prix,conventional,5,openf1
+Alpine,18.481,33.401,18.962,30,Qualifying,Qualifying,Qualifying,70.84400000000001,0.9245672768715796,qualifying,2024,8,Monaco Grand Prix,conventional,5,openf1
+Aston Martin,18.542,33.773,19.102,12,Qualifying,Qualifying,Qualifying,71.417,1.740864733955405,qualifying,2024,8,Monaco Grand Prix,conventional,5,openf1
+Ferrari,18.386,33.174,18.71,23,Qualifying,Qualifying,Qualifying,70.27000000000001,0.10684521689579007,qualifying,2024,8,Monaco Grand Prix,conventional,5,openf1
+Haas F1 Team,18.658,33.631,19.093,16,Qualifying,Qualifying,Qualifying,71.382,1.6910036327373756,qualifying,2024,8,Monaco Grand Prix,conventional,5,openf1
+Kick Sauber,19.052,34.008,19.323,12,Qualifying,Qualifying,Qualifying,72.38300000000001,3.1170311275732,qualifying,2024,8,Monaco Grand Prix,conventional,5,openf1
+McLaren,18.303,33.156,18.736,21,Qualifying,Qualifying,Qualifying,70.19500000000001,0.0,qualifying,2024,8,Monaco Grand Prix,conventional,5,openf1
+Mercedes,18.244,33.439,18.81,18,Qualifying,Qualifying,Qualifying,70.493,0.4245316617992545,qualifying,2024,8,Monaco Grand Prix,conventional,5,openf1
+Racing Bulls,18.595,33.47,18.793,18,Qualifying,Qualifying,Qualifying,70.858,0.9445117173587869,qualifying,2024,8,Monaco Grand Prix,conventional,5,openf1
+Red Bull Racing,18.255,33.424,18.888,22,Qualifying,Qualifying,Qualifying,70.56700000000001,0.529952275803125,qualifying,2024,8,Monaco Grand Prix,conventional,5,openf1
+Williams,18.487,33.597,18.864,24,Qualifying,Qualifying,Qualifying,70.94800000000001,1.0727259776337261,qualifying,2024,8,Monaco Grand Prix,conventional,5,openf1
+Alpine,20.445,23.1,29.395,231,Qualifying,Qualifying,Qualifying,72.94,1.7720106041579475,weekend,2024,9,Canadian Grand Prix,conventional,5,openf1
+Aston Martin,20.108,22.963,29.148,220,Qualifying,Qualifying,Qualifying,72.219,0.7660108832147294,weekend,2024,9,Canadian Grand Prix,conventional,5,openf1
+Ferrari,20.249,22.965,29.159,180,Qualifying,Qualifying,Qualifying,72.37299999999999,0.980884610018129,weekend,2024,9,Canadian Grand Prix,conventional,5,openf1
+Haas F1 Team,20.431,23.164,29.321,194,Qualifying,Qualifying,Qualifying,72.916,1.7385237895911843,weekend,2024,9,Canadian Grand Prix,conventional,5,openf1
+Kick Sauber,20.605,23.377,29.384,188,Qualifying,Qualifying,Qualifying,73.366,2.3664015627180124,weekend,2024,9,Canadian Grand Prix,conventional,5,openf1
+McLaren,20.149,22.776,29.056,229,Qualifying,Qualifying,Qualifying,71.981,0.4339333054276473,weekend,2024,9,Canadian Grand Prix,conventional,5,openf1
+Mercedes,20.057,22.642,28.971,221,Qualifying,Qualifying,Qualifying,71.67,0.0,weekend,2024,9,Canadian Grand Prix,conventional,5,openf1
+Racing Bulls,20.115,22.88,29.126,227,Qualifying,Qualifying,Qualifying,72.121,0.6292730570671035,weekend,2024,9,Canadian Grand Prix,conventional,5,openf1
+Red Bull Racing,19.987,22.902,29.09,192,Qualifying,Qualifying,Qualifying,71.979,0.43114273754709664,weekend,2024,9,Canadian Grand Prix,conventional,5,openf1
+Williams,20.239,22.967,29.267,151,Qualifying,Qualifying,Qualifying,72.473,1.1204130040463278,weekend,2024,9,Canadian Grand Prix,conventional,5,openf1
+Alpine,20.445,23.1,29.395,17,Qualifying,Qualifying,Qualifying,72.94,1.7720106041579475,qualifying,2024,9,Canadian Grand Prix,conventional,5,openf1
+Aston Martin,20.108,22.963,29.148,22,Qualifying,Qualifying,Qualifying,72.219,0.7660108832147294,qualifying,2024,9,Canadian Grand Prix,conventional,5,openf1
+Ferrari,20.249,22.965,29.159,21,Qualifying,Qualifying,Qualifying,72.37299999999999,0.980884610018129,qualifying,2024,9,Canadian Grand Prix,conventional,5,openf1
+Haas F1 Team,20.431,23.164,29.321,11,Qualifying,Qualifying,Qualifying,72.916,1.7385237895911843,qualifying,2024,9,Canadian Grand Prix,conventional,5,openf1
+Kick Sauber,20.605,23.377,29.384,10,Qualifying,Qualifying,Qualifying,73.366,2.3664015627180124,qualifying,2024,9,Canadian Grand Prix,conventional,5,openf1
+McLaren,20.149,22.776,29.056,29,Qualifying,Qualifying,Qualifying,71.981,0.4339333054276473,qualifying,2024,9,Canadian Grand Prix,conventional,5,openf1
+Mercedes,20.057,22.642,28.971,25,Qualifying,Qualifying,Qualifying,71.67,0.0,qualifying,2024,9,Canadian Grand Prix,conventional,5,openf1
+Racing Bulls,20.115,22.88,29.126,24,Qualifying,Qualifying,Qualifying,72.121,0.6292730570671035,qualifying,2024,9,Canadian Grand Prix,conventional,5,openf1
+Red Bull Racing,19.987,22.902,29.09,21,Qualifying,Qualifying,Qualifying,71.979,0.43114273754709664,qualifying,2024,9,Canadian Grand Prix,conventional,5,openf1
+Williams,20.239,22.967,29.267,26,Qualifying,Qualifying,Qualifying,72.473,1.1204130040463278,qualifying,2024,9,Canadian Grand Prix,conventional,5,openf1
+Alpine,21.547,28.677,21.633,231,Qualifying,Qualifying,Qualifying,71.857,0.6640236470868421,weekend,2024,10,Spanish Grand Prix,conventional,5,openf1
+Aston Martin,21.583,28.79,21.755,230,Qualifying,Qualifying,Qualifying,72.128,1.0436658588179215,weekend,2024,10,Spanish Grand Prix,conventional,5,openf1
+Ferrari,21.408,28.667,21.704,214,Qualifying,Qualifying,Qualifying,71.779,0.5547539330092555,weekend,2024,10,Spanish Grand Prix,conventional,5,openf1
+Haas F1 Team,21.555,28.935,21.78,251,Qualifying,Qualifying,Qualifying,72.27,1.2425927741899434,weekend,2024,10,Spanish Grand Prix,conventional,5,openf1
+Kick Sauber,21.58,28.843,21.726,212,Qualifying,Qualifying,Qualifying,72.149,1.073084627992671,weekend,2024,10,Spanish Grand Prix,conventional,5,openf1
+McLaren,21.383,28.402,21.598,223,Qualifying,Qualifying,Qualifying,71.383,0.0,weekend,2024,10,Spanish Grand Prix,conventional,5,openf1
+Mercedes,21.342,28.543,21.659,231,Qualifying,Qualifying,Qualifying,71.544,0.2255438970062862,weekend,2024,10,Spanish Grand Prix,conventional,5,openf1
+Racing Bulls,21.665,29.203,22.11,227,Qualifying,Qualifying,Qualifying,72.978,2.2344255635095234,weekend,2024,10,Spanish Grand Prix,conventional,5,openf1
+Red Bull Racing,21.494,28.553,21.551,225,Qualifying,Qualifying,Qualifying,71.598,0.30119216059847354,weekend,2024,10,Spanish Grand Prix,conventional,5,openf1
+Williams,21.767,29.193,22.141,210,Qualifying,Qualifying,Qualifying,73.101,2.4067354972472588,weekend,2024,10,Spanish Grand Prix,conventional,5,openf1
+Alpine,21.547,28.677,21.633,11,Qualifying,Qualifying,Qualifying,71.857,0.6640236470868421,qualifying,2024,10,Spanish Grand Prix,conventional,5,openf1
+Aston Martin,21.583,28.79,21.755,11,Qualifying,Qualifying,Qualifying,72.128,1.0436658588179215,qualifying,2024,10,Spanish Grand Prix,conventional,5,openf1
+Ferrari,21.408,28.667,21.704,5,Qualifying,Qualifying,Qualifying,71.779,0.5547539330092555,qualifying,2024,10,Spanish Grand Prix,conventional,5,openf1
+Haas F1 Team,21.555,28.935,21.78,8,Qualifying,Qualifying,Qualifying,72.27,1.2425927741899434,qualifying,2024,10,Spanish Grand Prix,conventional,5,openf1
+Kick Sauber,21.58,28.843,21.726,11,Qualifying,Qualifying,Qualifying,72.149,1.073084627992671,qualifying,2024,10,Spanish Grand Prix,conventional,5,openf1
+McLaren,21.383,28.402,21.598,8,Qualifying,Qualifying,Qualifying,71.383,0.0,qualifying,2024,10,Spanish Grand Prix,conventional,5,openf1
+Mercedes,21.342,28.543,21.659,11,Qualifying,Qualifying,Qualifying,71.544,0.2255438970062862,qualifying,2024,10,Spanish Grand Prix,conventional,5,openf1
+Racing Bulls,21.665,29.203,22.11,8,Qualifying,Qualifying,Qualifying,72.978,2.2344255635095234,qualifying,2024,10,Spanish Grand Prix,conventional,5,openf1
+Red Bull Racing,21.494,28.553,21.551,9,Qualifying,Qualifying,Qualifying,71.598,0.30119216059847354,qualifying,2024,10,Spanish Grand Prix,conventional,5,openf1
+Williams,21.767,29.193,22.141,7,Qualifying,Qualifying,Qualifying,73.101,2.4067354972472588,qualifying,2024,10,Spanish Grand Prix,conventional,5,openf1
+Alpine,16.429,29.141,19.621,228,Qualifying,Qualifying,Qualifying,65.19099999999999,1.3746559472530118,weekend,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Aston Martin,16.505,29.355,19.644,217,Qualifying,Qualifying,Qualifying,65.50399999999999,1.8613836751831148,weekend,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Ferrari,16.361,28.89,19.558,225,Qualifying,Qualifying,Qualifying,64.809,0.7806304134853281,weekend,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Haas F1 Team,16.374,29.065,19.79,228,Qualifying,Qualifying,Qualifying,65.229,1.4337474924969396,weekend,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Kick Sauber,16.535,29.274,19.908,214,Qualifying,Qualifying,Qualifying,65.717,2.1926073366818732,weekend,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+McLaren,16.251,28.847,19.456,225,Qualifying,Qualifying,Sprint Qualifying,64.554,0.3840950440854307,weekend,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Mercedes,16.338,28.882,19.523,240,Qualifying,Qualifying,Qualifying,64.743,0.6779977296406337,weekend,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Racing Bulls,16.405,29.145,19.691,226,Qualifying,Qualifying,Qualifying,65.241,1.4524079804687062,weekend,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Red Bull Racing,16.254,28.784,19.269,227,Qualifying,Qualifying,Qualifying,64.30699999999999,0.0,weekend,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Williams,16.442,29.357,19.888,218,Qualifying,Qualifying,Qualifying,65.687,2.1459561167524788,weekend,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Alpine,16.429,29.141,19.621,13,Qualifying,Qualifying,Qualifying,65.19099999999999,1.3746559472530118,qualifying,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Aston Martin,16.505,29.355,19.644,10,Qualifying,Qualifying,Qualifying,65.50399999999999,1.8613836751831148,qualifying,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Ferrari,16.361,28.89,19.558,11,Qualifying,Qualifying,Qualifying,64.809,0.7806304134853281,qualifying,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Haas F1 Team,16.374,29.065,19.79,13,Qualifying,Qualifying,Qualifying,65.229,1.4337474924969396,qualifying,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Kick Sauber,16.535,29.274,19.908,8,Qualifying,Qualifying,Qualifying,65.717,2.1926073366818732,qualifying,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+McLaren,16.251,28.847,19.494,11,Qualifying,Qualifying,Qualifying,64.592,0.4431865893293363,qualifying,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Mercedes,16.338,28.882,19.523,12,Qualifying,Qualifying,Qualifying,64.743,0.6779977296406337,qualifying,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Racing Bulls,16.405,29.145,19.691,10,Qualifying,Qualifying,Qualifying,65.241,1.4524079804687062,qualifying,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Red Bull Racing,16.254,28.784,19.269,14,Qualifying,Qualifying,Qualifying,64.30699999999999,0.0,qualifying,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Williams,16.442,29.357,19.888,8,Qualifying,Qualifying,Qualifying,65.687,2.1459561167524788,qualifying,2024,11,Austrian Grand Prix,sprint_qualifying,5,openf1
+Alpine,28.071,35.485,23.974,128,Practice 2,Practice 2,Practice 2,87.53,2.1150996885098694,weekend,2024,12,British Grand Prix,conventional,5,openf1
+Aston Martin,27.829,34.915,23.542,215,Practice 1,Qualifying,Qualifying,86.286,0.6638123126101014,weekend,2024,12,British Grand Prix,conventional,5,openf1
+Ferrari,27.914,34.891,23.538,213,Practice 2,Qualifying,Qualifying,86.343,0.7303102068434653,weekend,2024,12,British Grand Prix,conventional,5,openf1
+Haas F1 Team,27.813,34.783,23.462,188,Practice 2,Qualifying,Qualifying,86.058,0.3978207356767127,weekend,2024,12,British Grand Prix,conventional,5,openf1
+Kick Sauber,27.987,35.45,23.944,192,Practice 2,Practice 2,Practice 2,87.381,1.941271859724436,weekend,2024,12,British Grand Prix,conventional,5,openf1
+McLaren,27.712,34.567,23.438,207,Practice 2,Qualifying,Qualifying,85.717,0.0,weekend,2024,12,British Grand Prix,conventional,5,openf1
+Mercedes,27.918,34.508,23.295,194,Qualifying,Qualifying,Qualifying,85.721,0.004666518893570171,weekend,2024,12,British Grand Prix,conventional,5,openf1
+Racing Bulls,28.068,35.163,23.937,195,Practice 2,Qualifying,Qualifying,87.16799999999999,1.6927797286419244,weekend,2024,12,British Grand Prix,conventional,5,openf1
+Red Bull Racing,28.031,34.587,23.48,172,Practice 2,Qualifying,Qualifying,86.098,0.4444859246123922,weekend,2024,12,British Grand Prix,conventional,5,openf1
+Williams,28.004,34.874,23.637,215,Qualifying,Qualifying,Qualifying,86.515,0.9309705192668938,weekend,2024,12,British Grand Prix,conventional,5,openf1
+Alpine,29.752,38.201,25.749,11,Qualifying,Qualifying,Qualifying,93.702,9.310437349074308,qualifying,2024,12,British Grand Prix,conventional,5,openf1
+Aston Martin,27.892,34.915,23.542,21,Qualifying,Qualifying,Qualifying,86.349,0.7326092789398109,qualifying,2024,12,British Grand Prix,conventional,5,openf1
+Ferrari,28.009,34.891,23.538,18,Qualifying,Qualifying,Qualifying,86.438,0.8364344792991307,qualifying,2024,12,British Grand Prix,conventional,5,openf1
+Haas F1 Team,27.886,34.783,23.462,10,Qualifying,Qualifying,Qualifying,86.131,0.47829586682375247,qualifying,2024,12,British Grand Prix,conventional,5,openf1
+Kick Sauber,28.252,35.502,24.007,18,Qualifying,Qualifying,Qualifying,87.76100000000001,2.3798135812694854,qualifying,2024,12,British Grand Prix,conventional,5,openf1
+McLaren,28.025,34.567,23.438,21,Qualifying,Qualifying,Qualifying,86.03,0.36047176304523365,qualifying,2024,12,British Grand Prix,conventional,5,openf1
+Mercedes,27.918,34.508,23.295,23,Qualifying,Qualifying,Qualifying,85.721,0.0,qualifying,2024,12,British Grand Prix,conventional,5,openf1
+Racing Bulls,28.115,35.163,23.937,17,Qualifying,Qualifying,Qualifying,87.21499999999999,1.7428634756943895,qualifying,2024,12,British Grand Prix,conventional,5,openf1
+Red Bull Racing,28.036,34.587,23.48,12,Qualifying,Qualifying,Qualifying,86.10300000000001,0.44563175884555495,qualifying,2024,12,British Grand Prix,conventional,5,openf1
+Williams,28.004,34.874,23.637,20,Qualifying,Qualifying,Qualifying,86.515,0.926260776239185,qualifying,2024,12,British Grand Prix,conventional,5,openf1
+Alpine,27.945,27.517,21.849,181,Practice 3,Practice 3,Qualifying,77.311,2.863263215316869,weekend,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Aston Martin,27.598,26.933,21.4,227,Qualifying,Qualifying,Qualifying,75.931,1.027155763115517,weekend,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Ferrari,27.465,26.742,21.36,218,Qualifying,Qualifying,Qualifying,75.56700000000001,0.5428491597812668,weekend,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Haas F1 Team,27.588,27.092,21.593,214,Qualifying,Qualifying,Qualifying,76.273,1.48219108822627,weekend,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Kick Sauber,27.708,27.176,21.5,224,Qualifying,Qualifying,Qualifying,76.384,1.6298779919903028,weekend,2024,13,Hungarian Grand Prix,conventional,5,openf1
+McLaren,27.553,26.382,21.224,219,Qualifying,Qualifying,Qualifying,75.159,0.0,weekend,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Mercedes,27.572,26.754,21.431,214,Qualifying,Qualifying,Qualifying,75.757,0.7956465626205667,weekend,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Racing Bulls,27.714,26.877,21.387,205,Qualifying,Qualifying,Qualifying,75.978,1.0896898575020852,weekend,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Red Bull Racing,27.461,26.524,21.288,214,Qualifying,Qualifying,Qualifying,75.273,0.15167844170358435,weekend,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Williams,27.791,27.055,21.561,206,Qualifying,Qualifying,Qualifying,76.40700000000001,1.6604797828603468,weekend,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Alpine,28.484,27.536,21.849,6,Qualifying,Qualifying,Qualifying,77.869,3.6056892720765177,qualifying,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Aston Martin,27.598,26.933,21.4,11,Qualifying,Qualifying,Qualifying,75.931,1.027155763115517,qualifying,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Ferrari,27.465,26.742,21.36,19,Qualifying,Qualifying,Qualifying,75.56700000000001,0.5428491597812668,qualifying,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Haas F1 Team,27.588,27.092,21.593,12,Qualifying,Qualifying,Qualifying,76.273,1.48219108822627,qualifying,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Kick Sauber,27.708,27.176,21.5,17,Qualifying,Qualifying,Qualifying,76.384,1.6298779919903028,qualifying,2024,13,Hungarian Grand Prix,conventional,5,openf1
+McLaren,27.553,26.382,21.224,16,Qualifying,Qualifying,Qualifying,75.159,0.0,qualifying,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Mercedes,27.572,26.754,21.431,14,Qualifying,Qualifying,Qualifying,75.757,0.7956465626205667,qualifying,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Racing Bulls,27.714,26.877,21.387,14,Qualifying,Qualifying,Qualifying,75.978,1.0896898575020852,qualifying,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Red Bull Racing,27.461,26.524,21.288,11,Qualifying,Qualifying,Qualifying,75.273,0.15167844170358435,qualifying,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Williams,27.791,27.055,21.561,14,Qualifying,Qualifying,Qualifying,76.40700000000001,1.6604797828603468,qualifying,2024,13,Hungarian Grand Prix,conventional,5,openf1
+Alpine,30.135,44.98,28.286,147,Practice 2,Practice 2,Practice 2,103.401,1.1543616282368552,weekend,2024,14,Belgian Grand Prix,conventional,5,openf1
+Aston Martin,30.228,44.767,28.382,163,Practice 2,Practice 2,Practice 2,103.37700000000001,1.1308830866456177,weekend,2024,14,Belgian Grand Prix,conventional,5,openf1
+Ferrari,30.143,44.144,28.416,163,Practice 2,Practice 2,Practice 2,102.703,0.4715273769577921,weekend,2024,14,Belgian Grand Prix,conventional,5,openf1
+Haas F1 Team,30.191,44.876,28.299,149,Practice 2,Practice 2,Practice 2,103.36599999999999,1.1201220884162755,weekend,2024,14,Belgian Grand Prix,conventional,5,openf1
+Kick Sauber,30.26,45.033,28.35,125,Practice 2,Practice 2,Practice 2,103.643,1.39110358928205,weekend,2024,14,Belgian Grand Prix,conventional,5,openf1
+McLaren,30.199,43.782,28.24,166,Practice 2,Practice 2,Practice 2,102.22099999999999,0.0,weekend,2024,14,Belgian Grand Prix,conventional,5,openf1
+Mercedes,30.312,44.378,28.453,166,Practice 2,Practice 2,Practice 2,103.143,0.9019673061308353,weekend,2024,14,Belgian Grand Prix,conventional,5,openf1
+Racing Bulls,30.118,45.286,28.371,155,Practice 2,Practice 2,Practice 1,103.77499999999999,1.5202355680339785,weekend,2024,14,Belgian Grand Prix,conventional,5,openf1
+Red Bull Racing,30.281,43.904,28.286,165,Practice 2,Practice 2,Practice 2,102.471,0.24456814157562956,weekend,2024,14,Belgian Grand Prix,conventional,5,openf1
+Williams,30.293,45.053,28.344,152,Practice 2,Practice 2,Practice 1,103.69,1.4370823998982596,weekend,2024,14,Belgian Grand Prix,conventional,5,openf1
+Alpine,31.891,51.707,30.437,21,Qualifying,Qualifying,Qualifying,114.035,0.8275935242574972,qualifying,2024,14,Belgian Grand Prix,conventional,5,openf1
+Aston Martin,32.191,51.425,30.526,21,Qualifying,Qualifying,Qualifying,114.142,0.9222009036330858,qualifying,2024,14,Belgian Grand Prix,conventional,5,openf1
+Ferrari,32.027,51.176,30.294,22,Qualifying,Qualifying,Qualifying,113.497,0.35190408403256157,qualifying,2024,14,Belgian Grand Prix,conventional,5,openf1
+Haas F1 Team,32.263,53.468,30.491,12,Qualifying,Qualifying,Qualifying,116.222,2.761297624205339,qualifying,2024,14,Belgian Grand Prix,conventional,5,openf1
+Kick Sauber,32.241,51.752,30.375,14,Qualifying,Qualifying,Qualifying,114.368,1.122025835772189,qualifying,2024,14,Belgian Grand Prix,conventional,5,openf1
+McLaren,32.013,51.417,30.19,27,Qualifying,Qualifying,Qualifying,113.62,0.4606583612587256,qualifying,2024,14,Belgian Grand Prix,conventional,5,openf1
+Mercedes,31.993,51.046,30.348,24,Qualifying,Qualifying,Qualifying,113.387,0.25464416131000256,qualifying,2024,14,Belgian Grand Prix,conventional,5,openf1
+Racing Bulls,32.178,51.933,30.338,12,Qualifying,Qualifying,Qualifying,114.44899999999998,1.193644506140612,qualifying,2024,14,Belgian Grand Prix,conventional,5,openf1
+Red Bull Racing,31.941,50.837,30.321,24,Qualifying,Qualifying,Qualifying,113.099,0.0,qualifying,2024,14,Belgian Grand Prix,conventional,5,openf1
+Williams,32.143,51.859,30.443,11,Qualifying,Qualifying,Qualifying,114.44500000000001,1.190107781678007,qualifying,2024,14,Belgian Grand Prix,conventional,5,openf1
+Alpine,24.143,25.054,21.38,216,Qualifying,Qualifying,Qualifying,70.577,1.2974897018931175,weekend,2024,15,Dutch Grand Prix,conventional,5,openf1
+Aston Martin,23.951,25.123,21.195,221,Qualifying,Qualifying,Qualifying,70.269,0.8554246264693699,weekend,2024,15,Dutch Grand Prix,conventional,5,openf1
+Ferrari,24.16,25.201,21.16,199,Qualifying,Qualifying,Qualifying,70.521,1.2171142336342644,weekend,2024,15,Dutch Grand Prix,conventional,5,openf1
+Haas F1 Team,24.318,25.263,21.374,207,Qualifying,Qualifying,Qualifying,70.955,1.8400241126404815,weekend,2024,15,Dutch Grand Prix,conventional,5,openf1
+Kick Sauber,24.63,25.469,21.685,202,Qualifying,Practice 2,Practice 2,71.784,3.0298680981154957,weekend,2024,15,Dutch Grand Prix,conventional,5,openf1
+McLaren,23.824,24.819,21.03,226,Qualifying,Qualifying,Qualifying,69.673,0.0,weekend,2024,15,Dutch Grand Prix,conventional,5,openf1
+Mercedes,24.044,24.945,21.162,207,Qualifying,Practice 2,Qualifying,70.15100000000001,0.6860620326381905,weekend,2024,15,Dutch Grand Prix,conventional,5,openf1
+Racing Bulls,24.246,25.241,21.468,215,Qualifying,Qualifying,Qualifying,70.955,1.8400241126404815,weekend,2024,15,Dutch Grand Prix,conventional,5,openf1
+Red Bull Racing,24.065,24.731,21.126,209,Qualifying,Qualifying,Qualifying,69.92200000000001,0.35738377850818015,weekend,2024,15,Dutch Grand Prix,conventional,5,openf1
+Williams,24.158,25.18,21.285,208,Qualifying,Qualifying,Qualifying,70.623,1.363512407962908,weekend,2024,15,Dutch Grand Prix,conventional,5,openf1
+Alpine,24.143,25.054,21.38,10,Qualifying,Qualifying,Qualifying,70.577,1.2974897018931175,qualifying,2024,15,Dutch Grand Prix,conventional,5,openf1
+Aston Martin,23.951,25.123,21.195,17,Qualifying,Qualifying,Qualifying,70.269,0.8554246264693699,qualifying,2024,15,Dutch Grand Prix,conventional,5,openf1
+Ferrari,24.16,25.201,21.16,16,Qualifying,Qualifying,Qualifying,70.521,1.2171142336342644,qualifying,2024,15,Dutch Grand Prix,conventional,5,openf1
+Haas F1 Team,24.318,25.263,21.374,14,Qualifying,Qualifying,Qualifying,70.955,1.8400241126404815,qualifying,2024,15,Dutch Grand Prix,conventional,5,openf1
+Kick Sauber,24.63,25.672,21.743,8,Qualifying,Qualifying,Qualifying,72.045,3.4044751912505555,qualifying,2024,15,Dutch Grand Prix,conventional,5,openf1
+McLaren,23.824,24.819,21.03,11,Qualifying,Qualifying,Qualifying,69.673,0.0,qualifying,2024,15,Dutch Grand Prix,conventional,5,openf1
+Mercedes,24.044,24.984,21.162,11,Qualifying,Qualifying,Qualifying,70.19,0.7420378051756105,qualifying,2024,15,Dutch Grand Prix,conventional,5,openf1
+Racing Bulls,24.246,25.241,21.468,14,Qualifying,Qualifying,Qualifying,70.955,1.8400241126404815,qualifying,2024,15,Dutch Grand Prix,conventional,5,openf1
+Red Bull Racing,24.065,24.731,21.126,9,Qualifying,Qualifying,Qualifying,69.92200000000001,0.35738377850818015,qualifying,2024,15,Dutch Grand Prix,conventional,5,openf1
+Williams,24.158,25.18,21.285,6,Qualifying,Qualifying,Qualifying,70.623,1.363512407962908,qualifying,2024,15,Dutch Grand Prix,conventional,5,openf1
+Alpine,26.436,27.263,26.911,178,Qualifying,Qualifying,Qualifying,80.61,1.7456170244992242,weekend,2024,16,Italian Grand Prix,conventional,5,openf1
+Aston Martin,26.424,27.131,26.827,166,Qualifying,Qualifying,Qualifying,80.382,1.4578363436707154,weekend,2024,16,Italian Grand Prix,conventional,5,openf1
+Ferrari,26.223,26.732,26.356,189,Qualifying,Qualifying,Qualifying,79.311,0.10602446135787869,weekend,2024,16,Italian Grand Prix,conventional,5,openf1
+Haas F1 Team,26.341,27.074,26.763,171,Qualifying,Qualifying,Qualifying,80.17800000000001,1.2003483660873338,weekend,2024,16,Italian Grand Prix,conventional,5,openf1
+Kick Sauber,26.573,27.446,26.949,181,Practice 2,Qualifying,Qualifying,80.968,2.197483181238713,weekend,2024,16,Italian Grand Prix,conventional,5,openf1
+McLaren,26.395,26.579,26.253,173,Qualifying,Qualifying,Qualifying,79.227,0.0,weekend,2024,16,Italian Grand Prix,conventional,5,openf1
+Mercedes,26.296,26.672,26.3,169,Qualifying,Qualifying,Qualifying,79.268,0.05175003471038497,weekend,2024,16,Italian Grand Prix,conventional,5,openf1
+Racing Bulls,26.363,27.141,26.975,119,Qualifying,Qualifying,Qualifying,80.479,1.5802693526196787,weekend,2024,16,Italian Grand Prix,conventional,5,openf1
+Red Bull Racing,26.389,26.656,26.532,186,Qualifying,Qualifying,Qualifying,79.577,0.4417685889911205,weekend,2024,16,Italian Grand Prix,conventional,5,openf1
+Williams,26.395,27.071,26.769,172,Qualifying,Qualifying,Qualifying,80.235,1.2722935362944332,weekend,2024,16,Italian Grand Prix,conventional,5,openf1
+Alpine,26.436,27.263,26.911,14,Qualifying,Qualifying,Qualifying,80.61,1.7456170244992242,qualifying,2024,16,Italian Grand Prix,conventional,5,openf1
+Aston Martin,26.424,27.131,26.827,6,Qualifying,Qualifying,Qualifying,80.382,1.4578363436707154,qualifying,2024,16,Italian Grand Prix,conventional,5,openf1
+Ferrari,26.223,26.732,26.356,13,Qualifying,Qualifying,Qualifying,79.311,0.10602446135787869,qualifying,2024,16,Italian Grand Prix,conventional,5,openf1
+Haas F1 Team,26.341,27.074,26.763,9,Qualifying,Qualifying,Qualifying,80.17800000000001,1.2003483660873338,qualifying,2024,16,Italian Grand Prix,conventional,5,openf1
+Kick Sauber,26.706,27.446,26.949,4,Qualifying,Qualifying,Qualifying,81.101,2.365355245055345,qualifying,2024,16,Italian Grand Prix,conventional,5,openf1
+McLaren,26.395,26.579,26.253,8,Qualifying,Qualifying,Qualifying,79.227,0.0,qualifying,2024,16,Italian Grand Prix,conventional,5,openf1
+Mercedes,26.296,26.672,26.3,10,Qualifying,Qualifying,Qualifying,79.268,0.05175003471038497,qualifying,2024,16,Italian Grand Prix,conventional,5,openf1
+Racing Bulls,26.363,27.141,26.975,6,Qualifying,Qualifying,Qualifying,80.479,1.5802693526196787,qualifying,2024,16,Italian Grand Prix,conventional,5,openf1
+Red Bull Racing,26.389,26.656,26.532,10,Qualifying,Qualifying,Qualifying,79.577,0.4417685889911205,qualifying,2024,16,Italian Grand Prix,conventional,5,openf1
+Williams,26.395,27.071,26.769,7,Qualifying,Qualifying,Qualifying,80.235,1.2722935362944332,qualifying,2024,16,Italian Grand Prix,conventional,5,openf1
+Alpine,36.266,41.849,24.991,141,Qualifying,Qualifying,Practice 3,103.106,1.742648509966438,weekend,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Aston Martin,36.064,41.611,24.524,146,Qualifying,Qualifying,Qualifying,102.199,0.8476416025261502,weekend,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Ferrari,35.702,40.813,24.825,152,Qualifying,Qualifying,Qualifying,101.34,0.0,weekend,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Haas F1 Team,36.032,41.689,24.849,151,Qualifying,Qualifying,Qualifying,102.57000000000001,1.213735938425109,weekend,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Kick Sauber,36.474,42.32,24.824,151,Qualifying,Qualifying,Qualifying,103.618,2.2478784290507203,weekend,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+McLaren,35.782,40.972,24.803,149,Qualifying,Qualifying,Qualifying,101.55699999999999,0.2141306492993822,weekend,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Mercedes,36.045,41.052,24.602,148,Qualifying,Qualifying,Qualifying,101.69900000000001,0.3542530096704244,weekend,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Racing Bulls,36.51,41.578,24.831,132,Qualifying,Qualifying,Practice 3,102.919,1.5581211762383917,weekend,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Red Bull Racing,35.649,41.014,24.781,158,Qualifying,Qualifying,Qualifying,101.44400000000002,0.1026248273140018,weekend,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Williams,36.158,41.353,24.766,142,Qualifying,Qualifying,Qualifying,102.27699999999999,0.9246102230116238,weekend,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Alpine,36.266,41.849,25.007,7,Qualifying,Qualifying,Qualifying,103.122,1.7584369449378245,qualifying,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Aston Martin,36.064,41.611,24.524,11,Qualifying,Qualifying,Qualifying,102.199,0.8476416025261502,qualifying,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Ferrari,35.702,40.813,24.825,13,Qualifying,Qualifying,Qualifying,101.34,0.0,qualifying,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Haas F1 Team,36.032,41.689,24.849,11,Qualifying,Qualifying,Qualifying,102.57000000000001,1.213735938425109,qualifying,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Kick Sauber,36.474,42.32,24.824,7,Qualifying,Qualifying,Qualifying,103.618,2.2478784290507203,qualifying,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+McLaren,35.782,40.972,24.803,7,Qualifying,Qualifying,Qualifying,101.55699999999999,0.2141306492993822,qualifying,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Mercedes,36.045,41.052,24.602,15,Qualifying,Qualifying,Qualifying,101.69900000000001,0.3542530096704244,qualifying,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Racing Bulls,36.51,41.578,24.857,9,Qualifying,Qualifying,Qualifying,102.945,1.5837773830668977,qualifying,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Red Bull Racing,35.649,41.014,24.781,11,Qualifying,Qualifying,Qualifying,101.44400000000002,0.1026248273140018,qualifying,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Williams,36.158,41.353,24.766,11,Qualifying,Qualifying,Qualifying,102.27699999999999,0.9246102230116238,qualifying,2024,17,Azerbaijan Grand Prix,conventional,5,openf1
+Alpine,26.993,38.296,25.48,233,Qualifying,Qualifying,Qualifying,90.769,1.4178770949720754,weekend,2024,18,Singapore Grand Prix,conventional,5,openf1
+Aston Martin,26.647,38.13,25.437,212,Qualifying,Qualifying,Qualifying,90.214,0.7977653631284998,weekend,2024,18,Singapore Grand Prix,conventional,5,openf1
+Ferrari,26.533,37.759,25.455,213,Qualifying,Qualifying,Qualifying,89.747,0.27597765363127635,weekend,2024,18,Singapore Grand Prix,conventional,5,openf1
+Haas F1 Team,26.728,37.939,25.3,190,Qualifying,Qualifying,Qualifying,89.967,0.5217877094972012,weekend,2024,18,Singapore Grand Prix,conventional,5,openf1
+Kick Sauber,27.189,38.4,25.963,200,Qualifying,Qualifying,Qualifying,91.55199999999999,2.2927374301675796,weekend,2024,18,Singapore Grand Prix,conventional,5,openf1
+McLaren,26.586,37.63,25.284,204,Qualifying,Qualifying,Qualifying,89.5,0.0,weekend,2024,18,Singapore Grand Prix,conventional,5,openf1
+Mercedes,26.626,37.913,25.227,202,Qualifying,Qualifying,Qualifying,89.766,0.2972067039106241,weekend,2024,18,Singapore Grand Prix,conventional,5,openf1
+Racing Bulls,26.769,37.897,25.536,207,Qualifying,Qualifying,Qualifying,90.202,0.7843575418994497,weekend,2024,18,Singapore Grand Prix,conventional,5,openf1
+Red Bull Racing,26.615,37.663,25.361,196,Qualifying,Qualifying,Qualifying,89.639,0.15530726256982597,weekend,2024,18,Singapore Grand Prix,conventional,5,openf1
+Williams,26.839,37.939,25.575,151,Qualifying,Qualifying,Qualifying,90.353,0.9530726256983257,weekend,2024,18,Singapore Grand Prix,conventional,5,openf1
+Alpine,26.993,38.296,25.48,10,Qualifying,Qualifying,Qualifying,90.769,1.4178770949720754,qualifying,2024,18,Singapore Grand Prix,conventional,5,openf1
+Aston Martin,26.647,38.13,25.437,8,Qualifying,Qualifying,Qualifying,90.214,0.7977653631284998,qualifying,2024,18,Singapore Grand Prix,conventional,5,openf1
+Ferrari,26.533,37.759,25.455,11,Qualifying,Qualifying,Qualifying,89.747,0.27597765363127635,qualifying,2024,18,Singapore Grand Prix,conventional,5,openf1
+Haas F1 Team,26.728,37.939,25.3,11,Qualifying,Qualifying,Qualifying,89.967,0.5217877094972012,qualifying,2024,18,Singapore Grand Prix,conventional,5,openf1
+Kick Sauber,27.189,38.4,25.963,8,Qualifying,Qualifying,Qualifying,91.55199999999999,2.2927374301675796,qualifying,2024,18,Singapore Grand Prix,conventional,5,openf1
+McLaren,26.586,37.63,25.284,10,Qualifying,Qualifying,Qualifying,89.5,0.0,qualifying,2024,18,Singapore Grand Prix,conventional,5,openf1
+Mercedes,26.626,37.913,25.227,8,Qualifying,Qualifying,Qualifying,89.766,0.2972067039106241,qualifying,2024,18,Singapore Grand Prix,conventional,5,openf1
+Racing Bulls,26.769,37.897,25.536,8,Qualifying,Qualifying,Qualifying,90.202,0.7843575418994497,qualifying,2024,18,Singapore Grand Prix,conventional,5,openf1
+Red Bull Racing,26.615,37.663,25.361,11,Qualifying,Qualifying,Qualifying,89.639,0.15530726256982597,qualifying,2024,18,Singapore Grand Prix,conventional,5,openf1
+Williams,26.839,37.939,25.575,10,Qualifying,Qualifying,Qualifying,90.353,0.9530726256983257,qualifying,2024,18,Singapore Grand Prix,conventional,5,openf1
+Alpine,25.065,37.217,30.531,166,Qualifying,Qualifying,Qualifying,92.81299999999999,0.5231235784685095,weekend,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Aston Martin,25.261,37.286,30.683,168,Qualifying,Qualifying,Qualifying,93.22999999999999,0.9747644319289206,weekend,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Ferrari,25.043,37.055,30.463,186,Qualifying,Qualifying,Qualifying,92.561,0.25018953752842243,weekend,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Haas F1 Team,25.194,37.215,30.484,172,Qualifying,Qualifying,Sprint Qualifying,92.893,0.6097693057510956,weekend,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Kick Sauber,25.454,37.564,31.034,159,Qualifying,Qualifying,Qualifying,94.05199999999999,1.8650492797573692,weekend,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+McLaren,24.992,36.887,30.451,176,Qualifying,Qualifying,Qualifying,92.33000000000001,0.0,weekend,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Mercedes,25.111,37.028,30.687,125,Sprint Qualifying,Qualifying,Qualifying,92.826,0.53720350915194,weekend,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Racing Bulls,25.155,37.333,30.775,165,Qualifying,Qualifying,Qualifying,93.263,1.0105057944330031,weekend,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Red Bull Racing,24.868,36.986,30.507,174,Qualifying,Qualifying,Qualifying,92.361,0.0335752193219907,weekend,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Williams,25.249,37.591,30.888,162,Qualifying,Qualifying,Sprint Qualifying,93.72800000000001,1.5141340842629747,weekend,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Alpine,25.065,37.217,30.531,9,Qualifying,Qualifying,Qualifying,92.81299999999999,0.5231235784685095,qualifying,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Aston Martin,25.261,37.286,30.683,12,Qualifying,Qualifying,Qualifying,93.22999999999999,0.9747644319289206,qualifying,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Ferrari,25.043,37.055,30.463,14,Qualifying,Qualifying,Qualifying,92.561,0.25018953752842243,qualifying,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Haas F1 Team,25.194,37.215,30.564,10,Qualifying,Qualifying,Qualifying,92.97300000000001,0.6964150330336816,qualifying,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Kick Sauber,25.454,37.564,31.034,7,Qualifying,Qualifying,Qualifying,94.05199999999999,1.8650492797573692,qualifying,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+McLaren,24.992,36.887,30.451,13,Qualifying,Qualifying,Qualifying,92.33000000000001,0.0,qualifying,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Mercedes,25.223,37.028,30.687,7,Qualifying,Qualifying,Qualifying,92.938,0.6585075273475516,qualifying,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Racing Bulls,25.155,37.333,30.775,6,Qualifying,Qualifying,Qualifying,93.263,1.0105057944330031,qualifying,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Red Bull Racing,24.868,36.986,30.507,9,Qualifying,Qualifying,Qualifying,92.361,0.0335752193219907,qualifying,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Williams,25.249,37.591,30.954,5,Qualifying,Qualifying,Qualifying,93.79400000000001,1.5856168092710954,qualifying,2024,19,United States Grand Prix,sprint_qualifying,5,openf1
+Alpine,27.418,29.585,19.847,223,Qualifying,Qualifying,Qualifying,76.85,1.2970236996810103,weekend,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Aston Martin,27.504,29.665,19.873,175,Qualifying,Qualifying,Qualifying,77.042,1.55010149474073,weekend,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Ferrari,27.037,29.296,19.533,220,Qualifying,Qualifying,Qualifying,75.866,0.0,weekend,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Haas F1 Team,27.272,29.624,19.841,238,Qualifying,Qualifying,Qualifying,76.737,1.1480768723802326,weekend,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Kick Sauber,27.504,29.811,19.885,228,Practice 3,Qualifying,Qualifying,77.2,1.7583634302586137,weekend,2024,20,Mexico City Grand Prix,conventional,5,openf1
+McLaren,27.204,29.191,19.655,231,Qualifying,Qualifying,Practice 3,76.05,0.24253288693221187,weekend,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Mercedes,27.295,29.263,19.624,210,Qualifying,Qualifying,Qualifying,76.182,0.4165238710357677,weekend,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Racing Bulls,27.446,29.64,19.7,160,Qualifying,Qualifying,Qualifying,76.786,1.212664434661126,weekend,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Red Bull Racing,27.222,29.318,19.631,202,Qualifying,Qualifying,Qualifying,76.171,0.4020246223604973,weekend,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Williams,27.344,29.58,19.855,130,Qualifying,Qualifying,Qualifying,76.779,1.203437640049554,weekend,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Alpine,27.418,29.585,19.847,9,Qualifying,Qualifying,Qualifying,76.85,1.2970236996810103,qualifying,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Aston Martin,27.504,29.665,19.873,7,Qualifying,Qualifying,Qualifying,77.042,1.55010149474073,qualifying,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Ferrari,27.037,29.296,19.533,14,Qualifying,Qualifying,Qualifying,75.866,0.0,qualifying,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Haas F1 Team,27.272,29.624,19.841,11,Qualifying,Qualifying,Qualifying,76.737,1.1480768723802326,qualifying,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Kick Sauber,27.697,29.811,19.885,8,Qualifying,Qualifying,Qualifying,77.393,2.012759338834269,qualifying,2024,20,Mexico City Grand Prix,conventional,5,openf1
+McLaren,27.204,29.191,19.67,9,Qualifying,Qualifying,Qualifying,76.065,0.26230458967126946,qualifying,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Mercedes,27.295,29.263,19.624,9,Qualifying,Qualifying,Qualifying,76.182,0.4165238710357677,qualifying,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Racing Bulls,27.446,29.64,19.7,6,Qualifying,Qualifying,Qualifying,76.786,1.212664434661126,qualifying,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Red Bull Racing,27.222,29.318,19.631,12,Qualifying,Qualifying,Qualifying,76.171,0.4020246223604973,qualifying,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Williams,27.344,29.58,19.855,9,Qualifying,Qualifying,Qualifying,76.779,1.203437640049554,qualifying,2024,20,Mexico City Grand Prix,conventional,5,openf1
+Alpine,18.002,35.323,16.187,197,Sprint Qualifying,Sprint Qualifying,Sprint Qualifying,69.512,1.064262867112542,weekend,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Aston Martin,18.157,36.342,16.246,136,Sprint Qualifying,Sprint Qualifying,Practice 1,70.74499999999999,2.856935155568463,weekend,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Ferrari,17.983,35.04,16.061,185,Sprint Qualifying,Sprint Qualifying,Sprint Qualifying,69.084,0.44198895027625085,weekend,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Haas F1 Team,18.164,35.294,16.099,160,Practice 1,Sprint Qualifying,Sprint Qualifying,69.557,1.129688863041589,weekend,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Kick Sauber,18.387,35.801,16.338,192,Sprint Qualifying,Sprint Qualifying,Sprint Qualifying,70.52600000000001,2.538528642047111,weekend,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+McLaren,17.793,34.909,16.078,208,Sprint Qualifying,Sprint Qualifying,Sprint Qualifying,68.78,0.0,weekend,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Mercedes,17.97,35.236,16.193,199,Sprint Qualifying,Sprint Qualifying,Sprint Qualifying,69.399,0.8999709217795804,weekend,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Racing Bulls,18.233,35.353,16.177,191,Sprint Qualifying,Sprint Qualifying,Sprint Qualifying,69.763,1.4291945332945755,weekend,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Red Bull Racing,17.857,35.16,16.148,194,Sprint Qualifying,Sprint Qualifying,Sprint,69.16499999999999,0.5597557429485089,weekend,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Williams,18.063,35.536,16.238,100,Sprint Qualifying,Sprint Qualifying,Practice 1,69.837,1.536783948822329,weekend,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Alpine,21.545,44.371,18.43,16,Qualifying,Qualifying,Qualifying,84.346,1.4017792738639123,qualifying,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Aston Martin,22.201,44.478,18.299,9,Qualifying,Qualifying,Qualifying,84.97800000000001,2.1615773022361173,qualifying,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Ferrari,21.733,44.546,18.246,11,Qualifying,Qualifying,Qualifying,84.52499999999999,1.6169752344313393,qualifying,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Haas F1 Team,23.423,48.551,19.122,11,Qualifying,Qualifying,Qualifying,91.096,9.516710747775914,qualifying,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Kick Sauber,22.34,45.172,18.96,12,Qualifying,Qualifying,Qualifying,86.47200000000001,3.9576821351286373,qualifying,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+McLaren,21.414,43.807,17.959,21,Qualifying,Qualifying,Qualifying,83.18,0.0,qualifying,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Mercedes,21.463,44.025,18.09,9,Qualifying,Qualifying,Qualifying,83.578,0.47848040394324887,qualifying,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Racing Bulls,21.51,44.415,18.097,18,Qualifying,Qualifying,Qualifying,84.02199999999999,1.0122625631161064,qualifying,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Red Bull Racing,22.239,46.218,18.966,10,Qualifying,Qualifying,Qualifying,87.423,5.100985813897574,qualifying,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Williams,22.645,45.844,18.317,5,Qualifying,Qualifying,Qualifying,86.80600000000001,4.359220966578503,qualifying,2024,21,São Paulo Grand Prix,sprint_qualifying,5,openf1
+Alpine,26.212,30.928,35.514,158,Qualifying,Qualifying,Qualifying,92.654,0.5414790298952754,weekend,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Aston Martin,26.656,31.446,35.97,174,Qualifying,Qualifying,Qualifying,94.072,2.080190982583696,weekend,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Ferrari,26.051,30.898,35.448,187,Qualifying,Qualifying,Qualifying,92.39699999999999,0.26260105257445154,weekend,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Haas F1 Team,26.341,30.942,35.723,166,Qualifying,Qualifying,Qualifying,93.006,0.9234441972763241,weekend,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Kick Sauber,26.355,31.266,35.945,177,Qualifying,Qualifying,Qualifying,93.566,1.531116054473447,weekend,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+McLaren,26.161,31.012,35.613,179,Qualifying,Qualifying,Qualifying,92.786,0.6847159676631742,weekend,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Mercedes,25.736,30.845,35.574,191,Qualifying,Qualifying,Qualifying,92.155,0.0,weekend,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Racing Bulls,26.108,31.133,35.754,178,Qualifying,Qualifying,Qualifying,92.995,0.9115077857956733,weekend,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Red Bull Racing,26.067,30.929,35.703,192,Qualifying,Qualifying,Qualifying,92.699,0.5903098041343258,weekend,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Williams,26.398,31.45,35.901,148,Qualifying,Qualifying,Qualifying,93.749,1.729694536378923,weekend,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Alpine,26.212,30.928,35.514,22,Qualifying,Qualifying,Qualifying,92.654,0.5414790298952754,qualifying,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Aston Martin,26.656,31.446,35.97,7,Qualifying,Qualifying,Qualifying,94.072,2.080190982583696,qualifying,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Ferrari,26.051,30.898,35.448,25,Qualifying,Qualifying,Qualifying,92.39699999999999,0.26260105257445154,qualifying,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Haas F1 Team,26.341,30.942,35.723,13,Qualifying,Qualifying,Qualifying,93.006,0.9234441972763241,qualifying,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Kick Sauber,26.355,31.266,35.945,14,Qualifying,Qualifying,Qualifying,93.566,1.531116054473447,qualifying,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+McLaren,26.161,31.012,35.613,17,Qualifying,Qualifying,Qualifying,92.786,0.6847159676631742,qualifying,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Mercedes,25.736,30.845,35.574,26,Qualifying,Qualifying,Qualifying,92.155,0.0,qualifying,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Racing Bulls,26.108,31.133,35.754,20,Qualifying,Qualifying,Qualifying,92.995,0.9115077857956733,qualifying,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Red Bull Racing,26.067,30.929,35.703,21,Qualifying,Qualifying,Qualifying,92.699,0.5903098041343258,qualifying,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Williams,26.398,31.45,35.901,12,Qualifying,Qualifying,Qualifying,93.749,1.729694536378923,qualifying,2024,22,Las Vegas Grand Prix,conventional,5,openf1
+Alpine,30.062,27.561,23.813,139,Qualifying,Sprint Qualifying,Qualifying,81.436,1.1853582167441257,weekend,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Aston Martin,29.836,27.616,23.736,140,Qualifying,Qualifying,Qualifying,81.188,0.8772147809448017,weekend,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Ferrari,29.782,27.402,23.611,210,Qualifying,Qualifying,Qualifying,80.795,0.38890683631123135,weekend,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Haas F1 Team,30.022,27.381,23.858,169,Qualifying,Qualifying,Qualifying,81.261,0.9679182922889495,weekend,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Kick Sauber,29.872,27.533,24.088,191,Qualifying,Qualifying,Qualifying,81.493,1.2561815064237924,weekend,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+McLaren,29.731,27.335,23.597,185,Qualifying,Sprint Qualifying,Qualifying,80.66300000000001,0.2248950075793399,weekend,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Mercedes,29.649,27.268,23.565,201,Qualifying,Qualifying,Qualifying,80.482,0.0,weekend,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Racing Bulls,30.179,27.707,23.885,187,Qualifying,Qualifying,Qualifying,81.771,1.601600357844002,weekend,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Red Bull Racing,29.598,27.335,23.569,180,Qualifying,Qualifying,Qualifying,80.502,0.02485027708059029,weekend,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Williams,30.259,27.571,24.219,140,Qualifying,Sprint Qualifying,Qualifying,82.049,1.9470192092641891,weekend,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Alpine,30.062,27.562,23.813,14,Qualifying,Qualifying,Qualifying,81.437,1.186600730598153,qualifying,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Aston Martin,29.836,27.616,23.736,9,Qualifying,Qualifying,Qualifying,81.188,0.8772147809448017,qualifying,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Ferrari,29.782,27.402,23.611,26,Qualifying,Qualifying,Qualifying,80.795,0.38890683631123135,qualifying,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Haas F1 Team,30.022,27.381,23.858,19,Qualifying,Qualifying,Qualifying,81.261,0.9679182922889495,qualifying,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Kick Sauber,29.872,27.533,24.088,23,Qualifying,Qualifying,Qualifying,81.493,1.2561815064237924,qualifying,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+McLaren,29.731,27.412,23.597,22,Qualifying,Qualifying,Qualifying,80.74000000000001,0.32056857433961916,qualifying,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Mercedes,29.649,27.268,23.565,27,Qualifying,Qualifying,Qualifying,80.482,0.0,qualifying,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Racing Bulls,30.179,27.707,23.885,15,Qualifying,Qualifying,Qualifying,81.771,1.601600357844002,qualifying,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Red Bull Racing,29.598,27.335,23.569,23,Qualifying,Qualifying,Qualifying,80.502,0.02485027708059029,qualifying,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Williams,30.259,27.782,24.219,8,Qualifying,Qualifying,Qualifying,82.25999999999999,2.2091896324643923,qualifying,2024,23,Qatar Grand Prix,sprint_qualifying,5,openf1
+Alpine,17.062,35.871,30.032,189,Qualifying,Qualifying,Qualifying,82.965,0.4479690053877494,weekend,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Aston Martin,17.01,35.963,30.18,193,Qualifying,Qualifying,Qualifying,83.15299999999999,0.6755856892063594,weekend,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Ferrari,16.98,35.769,30.057,210,Qualifying,Qualifying,Qualifying,82.806,0.25546340577515814,weekend,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Haas F1 Team,17.075,35.718,30.062,185,Qualifying,Qualifying,Qualifying,82.855,0.3147890308130119,weekend,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Kick Sauber,17.117,35.897,30.15,149,Qualifying,Qualifying,Qualifying,83.16399999999999,0.6889036866638332,weekend,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+McLaren,16.958,35.776,29.861,178,Qualifying,Qualifying,Qualifying,82.595,0.0,weekend,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Mercedes,17.072,35.956,30.039,196,Qualifying,Qualifying,Qualifying,83.06700000000001,0.5714631636297707,weekend,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Racing Bulls,17.112,35.999,30.264,193,Qualifying,Qualifying,Qualifying,83.375,0.9443670924390135,weekend,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Red Bull Racing,17.022,35.73,30.132,147,Qualifying,Qualifying,Qualifying,82.884,0.34990011501907503,weekend,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Williams,17.129,36.079,30.563,138,Qualifying,Qualifying,Qualifying,83.771,1.4238150009080464,weekend,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Alpine,17.062,35.871,30.032,8,Qualifying,Qualifying,Qualifying,82.965,0.4479690053877494,qualifying,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Aston Martin,17.01,35.963,30.18,12,Qualifying,Qualifying,Qualifying,83.15299999999999,0.6755856892063594,qualifying,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Ferrari,16.98,35.769,30.057,9,Qualifying,Qualifying,Qualifying,82.806,0.25546340577515814,qualifying,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Haas F1 Team,17.075,35.718,30.062,10,Qualifying,Qualifying,Qualifying,82.855,0.3147890308130119,qualifying,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Kick Sauber,17.117,35.897,30.15,8,Qualifying,Qualifying,Qualifying,83.16399999999999,0.6889036866638332,qualifying,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+McLaren,16.958,35.776,29.861,9,Qualifying,Qualifying,Qualifying,82.595,0.0,qualifying,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Mercedes,17.072,35.956,30.039,8,Qualifying,Qualifying,Qualifying,83.06700000000001,0.5714631636297707,qualifying,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Racing Bulls,17.112,35.999,30.264,10,Qualifying,Qualifying,Qualifying,83.375,0.9443670924390135,qualifying,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Red Bull Racing,17.022,35.73,30.132,11,Qualifying,Qualifying,Qualifying,82.884,0.34990011501907503,qualifying,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
+Williams,17.129,36.079,30.563,5,Qualifying,Qualifying,Qualifying,83.771,1.4238150009080464,qualifying,2024,24,Abu Dhabi Grand Prix,conventional,5,openf1
